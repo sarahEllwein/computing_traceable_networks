@@ -1,13 +1,13 @@
 # Computing Traceable Networks
 
-Code and data for the GTN (graph tensor network) experiments: static decompositions
-(`gtn_svd_comp_1`, `gtn_svd_comp_2`, `fp_ic_comp`) and dynamic runs
-(`diffusion_comp`, `fp_comp`). The static decompositions are compared against TT and HT,
+Code and data for the GTN (graph tensor network) experiments: grid decompositions
+(`gtn_svd_comp_1`, `gtn_svd_comp_2`, `fp_ic_comp`) and PDE runs
+(`diffusion_comp`, `fp_comp`). The grid decompositions are compared against TT and HT,
 the dynamic runs against TT.
 
 ```
 gtn.py          GTN-SVD, addition, rounding, contraction (all GTN methods)
-experiments/    one folder per experiment: a Python script (GTN) and MATLAB scripts (TT; HT for the static decompositions)
+experiments/    one folder per experiment: a Python script (GTN & FCTN) and MATLAB scripts (TT; HT for the grid decompositions)
 plotters/       MATLAB figure scripts, one per figure
 results/        CSV output and metadata of every run
 figures/        .eps and .png of every figure
